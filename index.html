@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Martha Susana García Sandoval | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ENCABEZADO EDITORIAL (SIN MENÚ DE NAVEGACIÓN) -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Portafolio Profesional</span>
+        <h1>Martha Susana<br />García Sandoval</h1>
+        <p class="subtitle">Ingeniera en Entornos Virtuales y Negocios Digitales</p>
+        <p class="lead">
+          Diseño de identidad visual, piezas publicitarias, etiquetas y empaque, interfaces digitales, contenido para redes sociales y desarrollo web. Combino criterio de ingeniería con sensibilidad estética para crear soluciones visuales claras y atractivas.
+        </p>
+        <div class="hero-meta">
+          <span>Nezahualcóyotl, Estado de México</span>
+          <span class="dot">•</span>
+          <a href="mailto:m29sandovalg@gmail.com">m29sandovalg@gmail.com</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <p class="card-kicker">Enfoque & Herramientas</p>
+        <ul class="discipline-list">
+          <li>
+            <strong>Diseño Gráfico, Identidad & Publicidad</strong>
+            <span>Adobe Illustrator, Canva, Adobe Photoshop</span>
+          </li>
+          <li>
+            <strong>UI / UX & Prototipado</strong>
+            <span>Adobe XD</span>
+          </li>
+          <li>
+            <strong>Desarrollo & Entornos Web</strong>
+            <span>WordPress, WordPress Elementor, HTML5, CSS3, JavaScript, VS Code</span>
+          </li>
+          <li>
+            <strong>Video & Audio</strong>
+            <span>Filmora, CapCut, Audacity</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <!-- FILTROS DE CATEGORÍA (INTERACCIÓN EN LA MISMA PÁGINA) -->
+    <section class="projects-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Selección Curada</span>
+            <h2>Proyectos & Casos de Estudio</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="ui-web">UI / Sistemas</button>
+            <button class="filter-btn" data-filter="branding">Branding, Etiquetas & Impresos</button>
+            <button class="filter-btn" data-filter="social">Redes & Producto</button>
+            <button class="filter-btn" data-filter="video-3d">Video & 3D</button>
+          </div>
+        </div>
+
+        <!-- CUADRÍCULA DE PROYECTOS -->
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- 1. AZUMED -->
+          <article class="project-card" data-category="ui-web" data-project="azumed">
+            <div class="card-media">
+              <img src="assets/azumed-cover.jpg" alt="Interfaz UI de plataforma AZUMED" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>UI / UX · Sistema Web</span>
+                <strong>AZUMED</strong>
+              </div>
+              <span class="badge">UI / UX</span>
+            </div>
+            <div class="card-body">
+              <h3>AZUMED — Sistema de CRM</h3>
+              <p>Diseño de interfaz y flujo operativo: inicio de sesión, recuperación de cuenta, dashboard con indicadores clave y módulos de gestión.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator · Diseño UI</span>
+                <button class="detail-btn" data-open="azumed">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. ASLAM -->
+          <article class="project-card" data-category="branding" data-project="aslam">
+            <div class="card-media">
+              <img src="assets/Propuestas Logo ASLAM-04.pg" alt="Propuestas de logotipo ASLAM Abogados Laborales" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Branding · Identidad</span>
+                <strong>ASLAM</strong>
+              </div>
+              <span class="badge">Branding</span>
+            </div>
+            <div class="card-body">
+              <h3>ASLAM — Abogados Laborales en México</h3>
+              <p>Investigación de marca, moodboard conceptual, psicología del color y propuestas de logotipo para firma jurídica enfocada en pymes y trabajadores.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator · Branding</span>
+                <button class="detail-btn" data-open="aslam">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. BOSSMART HOME -->
+          <article class="project-card" data-category="branding" data-project="bossmart">
+            <div class="card-media">
+              <img src="assets/BOSSMART-HOME-LOGO_01.pg" alt="Identidad visual BOSSMART HOME" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Identidad · Papelería</span>
+                <strong>BOSSMART HOME</strong>
+              </div>
+              <span class="badge">Identidad</span>
+            </div>
+            <div class="card-body">
+              <h3>BOSSMART HOME — Smart Service</h3>
+              <p>Propuestas y logotipo oficial, junto con tarjetas de presentación con código QR para soluciones de seguridad electrónica, cámaras y alarmas.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator · Print</span>
+                <button class="detail-btn" data-open="bossmart">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. CONTRINEX MÉXICO (TARJETAS + CALENDARIO DE ESCRITORIO) -->
+          <article class="project-card" data-category="branding" data-project="contrinex">
+            <div class="card-media">
+              <img src="assets/contrinex-cover.jpg" alt="Papelería y calendario Contrinex México" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Papelería B2B · Calendario</span>
+                <strong>Contrinex México</strong>
+              </div>
+              <span class="badge">Corporativo</span>
+            </div>
+            <div class="card-body">
+              <h3>Contrinex México — Tarjetas & Calendario</h3>
+              <p>Tarjetas corporativas para ingeniería de ventas con QR y sensores industriales, además de diseño de calendario de escritorio para la marca.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator · Diseño Impreso</span>
+                <button class="detail-btn" data-open="contrinex">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. VOLTI (ETIQUETAS IMPRIMIBLES ADHESIVAS) -->
+          <article class="project-card" data-category="branding" data-project="volti">
+            <div class="card-media">
+              <img src="assets/volti-etiquetas-cover.jpg" alt="Diseño de etiquetas Volti" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Etiquetas Adhesivas</span>
+                <strong>Voltti</strong>
+              </div>
+              <span class="badge">Etiquetas</span>
+            </div>
+            <div class="card-body">
+              <h3>Voltti — Etiquetas Imprimibles</h3>
+              <p>Diseño de etiquetas listas para impresión y colocación directa sobre el producto, cuidando legibilidad y proporciones.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator · Etiquetado</span>
+                <button class="detail-btn" data-open="volti">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. ALIMENTOS NATURALES SAN JERÓNIMO -->
+          <article class="project-card" data-category="social" data-project="sanjeronimo">
+            <div class="card-media">
+              <img src="assets/5_20231010_170930_0004.jpg" alt="Diseño para redes Alimentos Naturales San Jerónimo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Social Media · Contenido</span>
+                <strong>San Jerónimo</strong>
+              </div>
+              <span class="badge">Social Media</span>
+            </div>
+            <div class="card-body">
+              <h3>Alimentos Naturales San Jerónimo</h3>
+              <p>Piezas informativas y promocionales para redes sociales sobre superalimentos y suplementos (Matcha, Moringa, Semillas de Chía, Proteína Vegetal, etc).</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator · Canva, Filmora</span>
+                <button class="detail-btn" data-open="sanjeronimo">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. KOZAS TV -->
+          <article class="project-card" data-category="social" data-project="kozas">
+            <div class="card-media">
+              <img src="assets/PRODUCTOS-KOAS_8.png" alt="Catálogo digital Kozas" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Producto · Catálogo</span>
+                <strong>Kozas</strong>
+              </div>
+              <span class="badge">Producto</span>
+            </div>
+            <div class="card-body">
+              <h3>Kozas — Visuales de Producto & TV</h3>
+              <p>Composición gráfica de producto para página web de artículos que salen en TV.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator · Photoshop</span>
+                <button class="detail-btn" data-open="kozas">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. AGV GESTORÍA VEHICULAR -->
+          <article class="project-card" data-category="social" data-project="agv">
+            <div class="card-media">
+              <img src="assets/MARTES 0.jpg" alt="Contenido digital AGV Asesoría Vehicular" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Publicidad · Redes Sociales</span>
+                <strong>AGV Vehicular</strong>
+              </div>
+              <span class="badge">Publicidad</span>
+            </div>
+            <div class="card-body">
+              <h3>AGV — Asesoría y Gestoría Vehicular</h3>
+              <p>Piezas publicitarias para redes sociales enfocadas en trámites vehiculares y emplacado.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator</span>
+                <button class="detail-btn" data-open="agv">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. CAMPAÑA AGENCIA THE JUNGLE MARKETING -->
+          <article class="project-card" data-category="social" data-project="tjm">
+            <div class="card-media">
+              <img src="assets/AñoNuevo2021_TJM.jpg" alt="Campaña Año Nuevo The Jungle Marketing" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Agencia · Multimarca</span>
+                <strong>The Jungle Marketing</strong>
+              </div>
+              <span class="badge">Agencia</span>
+            </div>
+            <div class="card-body">
+              <h3>Campaña Estacional Multimarca</h3>
+              <p>Adaptación de piezas conmemorativas para cuentas de agencia (coworking, tecnología, retail, servicios, etc.), respetando la personalidad de cada marca.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator</span>
+                <button class="detail-btn" data-open="tjm">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. INAH CORN & IMPRESOS COMERCIALES -->
+          <article class="project-card" data-category="branding" data-project="impresos">
+            <div class="card-media">
+              <img src="assets/inahcorn-cover.jpg" alt="Diseño impreso Inah Corn y gran formato" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Print · Gran Formato</span>
+                <strong>Inah Corn & Impresos</strong>
+              </div>
+              <span class="badge">Impresos</span>
+            </div>
+            <div class="card-body">
+              <h3>Inah Corn & Piezas Promocionales</h3>
+              <p>Tarjetas comerciales, diseño de lonas y artículos promocionales.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator· Print</span>
+                <button class="detail-btn" data-open="impresos">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. WONDERMIX — TUTORIALES EN VIDEO -->
+          <article class="project-card" data-category="video-3d" data-project="wondermix">
+            <div class="card-media">
+              <img src="assets/wondermix-cover.jpg" alt="Tutoriales en video WonderMix" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Video Tutorial · Producto</span>
+                <strong>WonderMix</strong>
+              </div>
+              <span class="badge">Video</span>
+            </div>
+            <div class="card-body">
+              <h3>WonderMix — Tutoriales en Video</h3>
+              <p>Producción y edición de videos tutoriales demostrativos para uso y aprovechamiento de licuadoras y equipos de cocina WonderMix.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Edición de Video · Audio</span>
+                <button class="detail-btn" data-open="wondermix">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. FAHURUSK -->
+          <article class="project-card" data-category="branding" data-project="FAHURUSK">
+            <div class="card-media">
+              <img src="assets/MarthaSusanaGarcíaSandovalTripulante.jpg" alt="Render 3D escena iluminada Susan" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Identidad · Social Media</span>
+                <strong>FAHURUSK</strong>
+              </div>
+              <span class="badge">Identidad</span>
+            </div>
+            <div class="card-body">
+              <h3>Coaching Motivacional</h3>
+              <p>Propuestas de naming y logotipo oficial, creación de perfiles para redes sociales y manejo de contenido orientado a la toma de cursos para crecimeinto personal y coaching motivacional.</p>
+              <div class="card-footer">
+                <span class="tools-tag">Illustrator · Filmora</span>
+                <button class="detail-btn" data-open="fahurusk">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13. ESCENA 3D -->
+          <article class="project-card" data-category="video-3d" data-project="scene3d">
+            <div class="card-media">
+              <img src="assets/MarthaSusanaGarcíaSandovalTripulante.jpg" alt="Render 3D escena iluminada Susan" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback">
+                <span>Entornos Virtuales 3D</span>
+                <strong>Escena 3D</strong>
+              </div>
+              <span class="badge">3D</span>
+            </div>
+            <div class="card-body">
+              <h3>Composición & Iluminación 3D</h3>
+              <p>Escena 3D de personajes, asignación de materiales, iluminación puntual y ambientación.</p>
+              <div class="card-footer">
+                <span class="tools-tag">3D · Iluminación · Render</span>
+                <button class="detail-btn" data-open="scene3d">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA RESUMIDA -->
+    <section class="experience-band">
+      <div class="container experience-grid">
+        <div>
+          <span class="eyebrow">Perfil & Trayectoria</span>
+          <h2>Ingeniería aplicada al diseño y negocios digitales</h2>
+          <p class="section-intro">
+            Formación en <strong>Entornos Virtuales y Negocios Digitales</strong> por la Universidad Tecnológica de Nezahualcóyotl, respaldada por experiencia práctica en identidad visual, publicidad, etiquetas e impresos, edición de video/audio, desarrollo web en WordPress y gestión administrativa.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="year">2025 — 2026</span>
+            <div>
+              <h4>Ingeniería en Entornos Virtuales y Negocios Digitales</h4>
+              <p>Universidad Tecnológica de Nezahualcóyotl · Enfoque en entornos digitales, UI/UX, web y negocios digitales.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2022 — 2024</span>
+            <div>
+              <h4>Diseñadora & Desarrolladora Web · Freelancer</h4>
+              <p>Creación de sitios web, identidad corporativa, piezas publicitarias, redes sociales y edición de video.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2021 — 2022</span>
+            <div>
+              <h4>Diseñadora · The Jungle Marketing</h4>
+              <p>Diseño para redes sociales, logotipos, impresión/sublimación, diseño UI y apoyo en WordPress.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CIERRE / CONTACTO DIRECTO -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <span class="eyebrow">Contacto Directo</span>
+        <h2>¿Construimos un proyecto juntos?</h2>
+        <p>Disponible para colaboraciones en diseño gráfico e identidad, UI/UX, contenido digital, video y desarrollo web.</p>
+      </div>
+      <div class="contact-box">
+        <a href="mailto:m29sandovalg@gmail.com" class="contact-primary">m29sandovalg@gmail.com</a>
+        <a href="tel:+525550642427" class="contact-secondary">55 5064 2427</a>
+        <span class="contact-location">Nezahualcóyotl, Estado de México</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Martha Susana García Sandoval</span>
+      <span>HTML · CSS · JavaScript</span>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALLE DE PROYECTO (SOPORTA IMÁGENES, PDF Y VIDEO) -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Cerrar ventana">&times;</button>
+      <div class="modal-content">
+        <span class="eyebrow" id="modalCategory">Categoría</span>
+        <h3 id="modalTitle">Título del proyecto</h3>
+        <p class="modal-desc" id="modalDescription">Descripción detallada.</p>
+        <div class="modal-meta" id="modalMeta"></div>
+        <div class="modal-gallery" id="modalGallery"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
